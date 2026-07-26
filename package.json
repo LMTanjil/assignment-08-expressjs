@@ -1,0 +1,26 @@
+{
+  "name": "assignment-08-expressjs",
+  "version": "1.0.0",
+  "description": "A simple Express.js server running on port 5000 with 5 routes (/, /about, /contact, /services, /students) — each returning a JSON response. Built to practice basic Express routing and app.listen().",
+  "homepage": "https://github.com/LMTanjil/assignment-08-expressjs#readme",
+  "bugs": {
+    "url": "https://github.com/LMTanjil/assignment-08-expressjs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LMTanjil/assignment-08-expressjs.git"
+  },
+  "license": "ISC",
+  "author": "Tanjil",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}

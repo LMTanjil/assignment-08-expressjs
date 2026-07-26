@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (your Groq API key goes here, never commit this)
+.env
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
